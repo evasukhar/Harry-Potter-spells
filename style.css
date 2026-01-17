@@ -1,0 +1,118 @@
+/* Основні налаштування сторінки */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Montserrat', sans-serif;
+    background-color: #f0f2f5;
+    /* Початковий колір */
+    display: flex;
+    justify-content: center;
+    /* Центруємо картку */
+    align-items: center;
+    height: 100vh;
+    transition: background-color 0.1s ease;
+    /* Плавна зміна кольору фону */
+}
+
+/* Магічна картка (Контейнер) */
+.container {
+    background: white;
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    /* Гарна тінь */
+    text-align: center;
+    width: 400px;
+    border: 2px solid #e1e1e1;
+}
+
+h1 {
+    color: #6c5ce7;
+    margin-bottom: 5px;
+}
+
+.subtitle {
+    color: #a4b0be;
+    margin-bottom: 30px;
+    font-size: 14px;
+}
+
+/* Панель керування */
+.control-panel {
+    background: #fdfdfd;
+    border: 2px dashed #dfe6e9;
+    padding: 20px;
+    border-radius: 15px;
+    margin-bottom: 20px;
+}
+
+.magic-block {
+    margin: 15px 0;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+label {
+    font-weight: bold;
+    color: #2d3436;
+}
+
+/* Стилізація інпутів */
+input[type="text"] {
+    padding: 10px;
+    border: 2px solid #ddd;
+    border-radius: 8px;
+    font-size: 16px;
+    outline: none;
+    transition: 0.3s;
+}
+
+input[type="text"]:focus {
+    border-color: #6c5ce7;
+    /* Фіолетовий при натисканні */
+}
+
+input[type="color"] {
+    width: 100%;
+    height: 40px;
+    border: none;
+    cursor: pointer;
+    background: none;
+}
+
+/* Кнопка */
+button {
+    background: linear-gradient(45deg, #6c5ce7, #a29bfe);
+    color: white;
+    border: none;
+    padding: 12px;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+
+button:hover {
+    transform: scale(1.05);
+    /* Збільшується при наведенні */
+}
+
+/* Блок результату */
+.result-box {
+    font-size: 18px;
+    font-weight: bold;
+    color: #555;
+    min-height: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Додатковий клас для зображень (якщо ми вставляємо картинку через JS) */
+.result-box img {
+    border-radius: 10px;
+    margin-top: 10px;
+    max-width: 100%;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
